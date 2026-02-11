@@ -5,7 +5,7 @@ class ContaBancaria(var nomeTitular: String) {
     private var saldo: Double = 1000.0
 
     fun consultar(){
-        println("na conta $saldo")
+        println("Saldo na conta $saldo")
     }
 
     fun sacar(saque: Double){

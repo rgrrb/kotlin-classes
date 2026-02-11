@@ -1,23 +1,24 @@
+import model.Produtos
 
 fun main(args: Array<String>) {
 
-    val produtos = mapOf(
-        "Arroz" to 25.90,
-        "Feijão" to 12.50,
-        "Macarrão" to 6.80,
-        "Açúcar" to 4.99,
-        "Café" to 18.75
+    val produtos = arrayOf(
+        Produtos("Arroz", 5.90),
+        Produtos("Feijão",  12.50),
+        Produtos("Macarrão", 6.80),
+        Produtos("Açúcar", 4.99),
+        Produtos("Café", 18.75)
     )
 
-    var maiorPreço: Double = 0.0
-    var nomeProduto = ""
+    var produtoMaior = Produtos()
+
     for(produto in produtos){
-        if(produto.value > maiorPreço){
-            maiorPreço = produto.value
-            nomeProduto = produto.key
+        if(produto.preco > produtoMaior.preco){
+            produtoMaior.nome = produto.nome
+            produtoMaior.preco = produto.preco
         }
 
     }
-    println("preço: $maiorPreço, nome: $nomeProduto")
+    println("preço: ${produtoMaior.preco}, nome: ${produtoMaior.nome}")
 
 }

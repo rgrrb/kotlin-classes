@@ -1,9 +1,12 @@
 package model
 
-open class Funcionario (var nome: String, var salario: Double) {
+open class Funcionario () {
+
+    var nome: String = ""
+    var salario: Double = 0.0
 
     open fun getSalario(){
-        println("seu salário é $salario!")
+        println("Olá, $nome. Seu salário é $salario!")
     }
 
 }

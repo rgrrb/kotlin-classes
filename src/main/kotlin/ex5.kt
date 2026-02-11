@@ -1,13 +1,24 @@
 fun main(args: Array<String>) {
 
-    val numero = readln()!!.toInt()
-    var numeroFatorial = numero - 1
+    var numero = mutableListOf(5,2,3)
+5
 
-    var resultadoFatorial = numero
-    while(numeroFatorial > 0){
-        resultadoFatorial = (resultadoFatorial * numeroFatorial)
-        numeroFatorial--
+    fun calculoFatorial(numero: Int){
+        var numero = numero
+        var numeroFatorial = numero - 1
 
+        while(numeroFatorial > 0){
+            numero = (numero * numeroFatorial)
+            numeroFatorial--
+
+        }
+        println(numero)
     }
-    println(resultadoFatorial)
+
+    numero.forEach { numerofatorial ->
+        calculoFatorial(numerofatorial)
+    }
+
+
+
 }
